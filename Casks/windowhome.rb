@@ -1,6 +1,6 @@
 cask "windowhome" do
-  version "0.1.0"
-  sha256 "128e5f5ecbe157c51cef387eca3b4b3abf8eda92ba94c5e3fd0db31406298e79"
+  version "0.2.0"
+  sha256 "41a4f1d72a1bd4d601ce7309fa6ccc3337d1ae9affdb2988407c30d7a7e7345b"
 
   url "https://github.com/msull/homebrew-windowhome/releases/download/v#{version}/WindowHome-#{version}-arm64.zip"
   name "WindowHome"
